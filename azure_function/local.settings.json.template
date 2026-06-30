@@ -1,0 +1,11 @@
+{
+  "IsEncrypted": false,
+  "Values": {
+    "AzureWebJobsStorage": "UseDevelopmentStorage=true",
+    "FUNCTIONS_WORKER_RUNTIME": "python",
+    "KEY_VAULT_URL": "https://<YOUR_KEY_VAULT_NAME>.vault.azure.net/",
+    "NOTIFICATION_EMAIL": "user@example.com",
+    "ONEDRIVE_BASE_PATH": "/Marketing Agent",
+    "GRAPH_USER_EMAIL": "user@example.com"
+  }
+}
